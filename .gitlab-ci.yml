@@ -1,0 +1,10 @@
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - for f in $(ls -A | grep -v -E '^(public$|\..*|.*\.md$|.*\.ya?ml$)'); do cp -r "$f" public/; done
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

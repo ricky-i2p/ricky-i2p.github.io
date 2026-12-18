@@ -1,0 +1,5 @@
+# Forgejo
+custom:
+  - http://ricky.i2p/donate.html  # eepsite
+  - http://fimztf32o5uhzun5ihjeqg2uyqd7o55qbu5oq3b5oyxfzi3py75q.b32.i2p/donate.html  # b32
+  - http://icomll4qghr66chpjps33hulawban5n7c7b4mmsz52stbscya7nhjoid.onion/donate.html  # tor

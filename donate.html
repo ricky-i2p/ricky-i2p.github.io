@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Ricky (clearnet): profile page">
+	<title>Donate - Ricky (clearnet)</title>
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+	<header class="site-header">
+		<h1>Ricky-I2P</h1>
+		<nav>
+			<a href="index.html">Home</a>
+			<a href="donate.html" class="active-nav">Donate</a>
+			<a href="privacy.html">Privacy</a>
+			<a href="terms.html">Terms</a>
+		</nav>
+	</header>
+
+	<main class="content">
+		<section class="intro">
+			<h2>Support the Code</h2>
+			<p>Donations help me not starve to death. Scan a QR code or copy an address below.</p>
+		</section>
+
+		<section class="donate-grid">
+
+			<article class="coin-card">
+				<img class="qr" src="img/qr/xmr.png" alt="Money (XMR) donation QR code">
+				<h3>Monero (XMR)</h3>
+				<code class="address" id="addr-xmr">83o2qaBv2WGW62aQKSxFMSHndSCAdjfD1Ag2WhenZt1YTZjVmYafrmbMAKtvyQUFfqWCvJhag2WaELZkprdRt5VkFBxNuk3</code>
+				<button class="copy-btn" type="button" data-target="addr-xmr">Copy address</button>
+			</article>
+
+            <article class="coin-card">
+				<img class="qr" src="img/qr/btc.png" alt="Spamcoin (BTC) donation QR code">
+				<h3>Bitcoin (BTC)</h3>
+				<code class="address" id="addr-btc">14jJM5TYxgpAEPiNPB2iUcytTdUezceBEp</code>
+				<button class="copy-btn" type="button" data-target="addr-btc">Copy address</button>
+			</article>
+
+			<article class="coin-card">
+				<img class="qr" src="img/qr/zec.png" alt="Ztrash (ZEC) donation QR code">
+				<h3>Zcash (ZEC)</h3>
+				<code class="address" id="addr-zec">u14tahsvs68nlq9ap9lf4jg8d8dac2up6qcwc3yja9dc64k92x4qt9fh407rdtgp27wwthv8g6dcudt7vq28g740s232455zeuyg4s3pny</code>
+				<button class="copy-btn" type="button" data-target="addr-zec">Copy address</button>
+			</article>
+
+			<article class="coin-card">
+				<img class="qr" src="img/qr/eth.png" alt="Stablecoins (ETH) donation QR code">
+				<h3>Ethereum (ETH)</h3>
+				<code class="address" id="addr-eth">0x77253973DEab1812D5418Eb15a34baFe8D29a953</code>
+				<button class="copy-btn" type="button" data-target="addr-eth">Copy address</button>
+			</article>
+
+		</section>
+
+		<p class="note">Always check the address on your wallet's screen before sending. Donations are not refundable.</p>
+	</main>
+
+	<footer class="site-footer">
+		<p>
+			<a href="http://fimztf32o5uhzun5ihjeqg2uyqd7o55qbu5oq3b5oyxfzi3py75q.b32.i2p" target="_blank" rel="noopener noreferrer" title="http://ricky.i2p">Eepsite <span class="external-icon">↗</span></a> &middot;
+			<a href="http://icomll4qghr66chpjps33hulawban5n7c7b4mmsz52stbscya7nhjoid.onion" target="_blank" rel="noopener noreferrer" title="Tor (mirror)">Onion <span class="external-icon">↗</span></a> 
+		</p>
+		<p class="copyright">&copy; ricky-i2p</p>
+	</footer>
+
+	<script src="js/donate.js"></script>
+</body>
+</html>

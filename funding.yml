@@ -1,0 +1,5 @@
+# Codeberg
+custom:
+  - https://ricky-i2p.codeberg.page/donate.html  # clearnet
+  - http://ricky.i2p/donate.html  # eepsite
+  - http://icomll4qghr66chpjps33hulawban5n7c7b4mmsz52stbscya7nhjoid.onion/donate.html  # tor
